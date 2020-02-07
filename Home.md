@@ -1,9 +1,9 @@
-Added multipart request spec here https://github.com/tupikoff/graphql and use it on a current project  where we have graphql-php/graphql-php server with Ecodev/graphql-upload.
+Added multipart request spec and use it on a current project where we have graphql-php/graphql-php server with Ecodev/graphql-upload.
 
 It's hardcoded to use $files variable, currently.
-Glad to hear proposals of how to make convenience interface.
+Glad to hear proposals on how to make a convenient interface.
 
-Using example:
+Usage example:
 
 ```
 func (graph *Graphql) MutationFiles(location string, files []string) error {
